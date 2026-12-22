@@ -1,2 +1,64 @@
-# filmmaking-sauce
-Original, source-attributed filmmaking skills for AI agents. Unofficial and MIT licensed.
+# Filmmaking Sauce
+
+An unofficial, source-attributed collection of original agent skills inspired by filmmaking techniques shared publicly by Adrian Per (@omgadrian). Use them to produce stronger short films, vlogs, and educational videos without merely copying another creator's look.
+
+**v0.1:** 32 named skills, based on 27 distinct publicly accessible newsletter posts. These are reusable adaptations, not a complete review of the creator's entire video or newsletter catalog. No original footage, transcripts, article copies, course material, or paid assets are included.
+
+## How to use
+
+Each folder in `skills/` is a self-contained Codex skill. Read an applicable `SKILL.md` directly or install that skill folder in your agent's supported user-skill directory (for Codex, usually `~/.codex/skills`). Do not overwrite an existing skill without reviewing the difference. Restart or refresh the agent's skill discovery if needed.
+
+For example, give your agent `$film-paper-edit` when planning an edit, then `$film-motion-match` for continuity-sensitive shots and `$film-export-readback` for final verification. The general steps never authorize external publication or changing source footage.
+
+## Available skills
+
+| Skill | Purpose |
+|---|---|
+| [film-purpose-brief](skills/film-purpose-brief/SKILL.md) | Define a video’s emotional goal, viewer takeaway and decision filter before planning shots. |
+| [film-story-tension](skills/film-story-tension/SKILL.md) | Build a strong story arc with an honest stake and a payoff from real footage. |
+| [film-paper-edit](skills/film-paper-edit/SKILL.md) | Plan each narration beat against its necessary footage before filming or editing. |
+| [film-shot-grammar](skills/film-shot-grammar/SKILL.md) | Choose the right framing scale and angle for the story function rather than maximizing shot variety. |
+| [film-detail-broll](skills/film-detail-broll/SKILL.md) | Use meaningful small actions and objects to make a broad idea concrete. |
+| [film-motion-match](skills/film-motion-match/SKILL.md) | Make cuts feel continuous by editing during a matched movement across angles. |
+| [film-swell-contrast](skills/film-swell-contrast/SKILL.md) | Create a motivated audio swell or quiet-to-loud moment with contrast. |
+| [film-rhythm-first](skills/film-rhythm-first/SKILL.md) | Use a rhythm map to plan the timing of a music-led sequence without cutting mechanically. |
+| [film-vertical-framing](skills/film-vertical-framing/SKILL.md) | Shoot and crop vertical footage natively with purposeful placement and safe regions. |
+| [film-location-scout](skills/film-location-scout/SKILL.md) | Scout a filming location at the intended shoot time before planning final coverage. |
+| [film-solo-focus](skills/film-solo-focus/SKILL.md) | Verify focus before filming yourself without a camera operator. |
+| [film-hook-payoff](skills/film-hook-payoff/SKILL.md) | Design an opening that works visually and audibly and delivers an honest promise. |
+| [film-story-before-effects](skills/film-story-before-effects/SKILL.md) | Lock a coherent cut before motion graphics, effects or typography. |
+| [film-original-voice](skills/film-original-voice/SKILL.md) | Analyze references by their mechanism and tell a distinct story in the creator's own perspective. |
+| [film-footage-ingest](skills/film-footage-ingest/SKILL.md) | Organize new recordings and editing iterations so projects remain searchable and recoverable. |
+| [film-rough-storyboard](skills/film-rough-storyboard/SKILL.md) | Use a compact visual plan to prevent overplanning and preserve room for discovery. |
+| [film-deliberate-repetition](skills/film-deliberate-repetition/SKILL.md) | Improve by finishing small projects and changing one decision at a time. |
+| [film-lens-intent](skills/film-lens-intent/SKILL.md) | Choose focal length and camera position to control context, perspective and visual emphasis. |
+| [film-phone-exposure](skills/film-phone-exposure/SKILL.md) | Configure phone video recording for intentional motion and stable exposure without assuming every phone supports the same codec or controls. |
+| [film-osmo-pocket-3](skills/film-osmo-pocket-3/SKILL.md) | Set a deliberate DJI Osmo Pocket 3 capture baseline for controlled log footage, checking lighting and grading compatibility. |
+| [film-consistent-white-balance](skills/film-consistent-white-balance/SKILL.md) | Prevent unwanted color shifts between shots by locking and testing scene white balance. |
+| [film-text-occlusion](skills/film-text-occlusion/SKILL.md) | Compose an original typography system with text behind a filmed subject using controlled layer separation. |
+| [film-small-space-coverage](skills/film-small-space-coverage/SKILL.md) | Get varied cinematic coverage from one ordinary room without pretending it is multiple locations. |
+| [film-match-voiceover-dialogue](skills/film-match-voiceover-dialogue/SKILL.md) | Capture narration to blend naturally with on-camera speech using a consistent microphone chain. |
+| [film-sync-external-audio](skills/film-sync-external-audio/SKILL.md) | Record clean external audio for an event and synchronize it to multiple camera angles. |
+| [film-export-readback](skills/film-export-readback/SKILL.md) | Choose a clean master and test an export against its actual publishing destination and source timeline. |
+| [film-review-craft-vs-reach](skills/film-review-craft-vs-reach/SKILL.md) | Use separate pre-publication craft review and later audience-performance review to improve future edits. |
+| [film-repeatable-series](skills/film-repeatable-series/SKILL.md) | Define a recognizable short-form series grounded in a creator's actual life and recurring audience needs. |
+| [film-grade-consistency](skills/film-grade-consistency/SKILL.md) | Use restrained color decisions and diagnose timeline-to-export differences without guessing the cause. |
+| [film-vertical-depth](skills/film-vertical-depth/SKILL.md) | Use camera height, center weighting and depth cues to keep moving subjects readable in tall video. |
+| [film-idea-from-observation](skills/film-idea-from-observation/SKILL.md) | Turn a personal observation into a practical voiceover or short-film outline rather than starting with generic trend prompts. |
+| [film-vertical-graphic-layout](skills/film-vertical-graphic-layout/SKILL.md) | Compose vertical hooks and captions with visible eye-line hierarchy and interactive UI margins. |
+
+## Quality checks
+
+Run `python3 tests/validate_skills.py` to validate the manifest, YAML frontmatter shape, references and file allowlist. All 32 SKILL.md files were additionally checked using the Codex skill creator validator. The checks are structural, not evidence of improved viewer engagement or tool-specific performance. The output of any skill needs human or agent verification against actual footage, environment and platform requirements.
+
+## Sources and attribution
+
+- [AP Creative Community Newsletter](https://omgadrian.beehiiv.com/archive)
+- [Creator's free resources](https://www.omgadrian.com/newsletterdownloads)
+- [Adrian Per's own site](https://www.omgadrian.com/)
+
+See [SOURCES.md](SOURCES.md) for the source-to-skill matrix. Respect the creator's original work and visit their official resources for original tutorials and courses. This independent collection is not affiliated with or endorsed by Adrian Per.
+
+## License
+
+The original text and code in this repository are MIT-licensed. This license does not grant rights to Adrian Per's writing, recordings, brand, paid products or other third-party material.
