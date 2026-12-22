@@ -2,7 +2,18 @@
 
 An unofficial, source-attributed collection of original agent skills inspired by filmmaking techniques shared publicly by Adrian Per (@omgadrian). Use them to produce stronger short films, vlogs, and educational videos without merely copying another creator's look.
 
-**v0.1:** 32 named skills, based on 27 distinct publicly accessible newsletter posts. These are reusable adaptations, not a complete review of the creator's entire video or newsletter catalog. No original footage, transcripts, article copies, course material, or paid assets are included.
+**v0.2 — 54 named skills.** Independently enumerated all 121 distinct newsletter posts in [the public sitemap](https://omgadrian.beehiiv.com/sitemap.xml) on 2026-12-22. Written text was available for 120; one remains unavailable. Every URL has a specific review disposition and summary in the coverage manifest. Spotlights, repeating ideas, announcements, and linked-media-only posts do not automatically become new skills.
+
+| Coverage | Result |
+|---|---:|
+| Public newsletter sitemap entries | 121 |
+| Written material reviewed | 120 |
+| Unavailable article text | 1 |
+| Total skills | 54 |
+| Independent audiovisual reviews | 0 |
+| Public video links cataloged | 12 |
+
+This is a review of accessible written evidence, not of every image, linked tutorial, private workshop, paid course or creator video. The video catalog has metadata-only and target-unavailable statuses. No original media, transcripts, article copies or paid assets are included.
 
 ## How to use
 
@@ -46,18 +57,43 @@ For example, give your agent `$film-paper-edit` when planning an edit, then `$fi
 | [film-vertical-depth](skills/film-vertical-depth/SKILL.md) | Use camera height, center weighting and depth cues to keep moving subjects readable in tall video. |
 | [film-idea-from-observation](skills/film-idea-from-observation/SKILL.md) | Turn a personal observation into a practical voiceover or short-film outline rather than starting with generic trend prompts. |
 | [film-vertical-graphic-layout](skills/film-vertical-graphic-layout/SKILL.md) | Compose vertical hooks and captions with visible eye-line hierarchy and interactive UI margins. |
+| [film-show-the-tool-in-use](skills/film-show-the-tool-in-use/SKILL.md) | Build reviews and process videos around an actual use case rather than unsupported features or generic B-roll. |
+| [film-video-postcard](skills/film-video-postcard/SKILL.md) | Make a compact visual memory of a real place, feeling or small journey using deliberate coverage. |
+| [film-brand-fit](skills/film-brand-fit/SKILL.md) | Screen a proposed branded creative project for audience fit, authentic claims and the scope of rights before making a recommendation. |
+| [film-archive-and-present](skills/film-archive-and-present/SKILL.md) | Combine authentic archival and current visuals to tell how a person, process or place changed over time. |
+| [film-one-take-monologue](skills/film-one-take-monologue/SKILL.md) | Create an authentic direct-to-camera monologue from simple talking points without forcing elaborate edits. |
+| [film-local-documentary](skills/film-local-documentary/SKILL.md) | Plan a respectful short documentary about a real place, person or local business and ground the story in observation. |
+| [film-visual-mood](skills/film-visual-mood/SKILL.md) | Coordinate lighting, color and sound to express the intended feeling rather than chasing a generic cinematic look. |
+| [film-dynamic-static](skills/film-dynamic-static/SKILL.md) | Plan a meaningful mix of locked-off compositions and moving coverage, with movement serving a visual or narrative function. |
+| [film-wordless-story](skills/film-wordless-story/SKILL.md) | Build a comprehensible short visual story that does not depend on spoken exposition. |
+| [film-gear-upgrade-evidence](skills/film-gear-upgrade-evidence/SKILL.md) | Determine whether an actual filmmaking limitation requires different equipment or can be solved through technique. |
+| [film-batch-production](skills/film-batch-production/SKILL.md) | Schedule an efficient, sustainable writing, filming, editing and delivery pipeline around actual project deadlines. |
+| [film-sustainable-practice](skills/film-sustainable-practice/SKILL.md) | Structure creative work to preserve energy and return to projects with a useful review perspective. |
+| [film-log-exposure](skills/film-log-exposure/SKILL.md) | Assess log footage exposure with a test, avoiding assumptions about a particular camera's visual settings. |
+| [film-visual-metaphor](skills/film-visual-metaphor/SKILL.md) | Translate an abstract thought into a concrete repeated action or object without making the story misleading. |
+| [film-production-budget](skills/film-production-budget/SKILL.md) | Prepare a production quote from actual phases, deliverables and usage scope rather than an arbitrary video price. |
+| [film-log-grade](skills/film-log-grade/SKILL.md) | Apply a color-managed log-to-delivery grading workflow and use measured contrast rather than indiscriminate saturation. |
+| [film-one-hour-practice](skills/film-one-hour-practice/SKILL.md) | Use a focused filming exercise to turn theory into a completed, reviewable short. |
+| [film-visual-juxtaposition](skills/film-visual-juxtaposition/SKILL.md) | Create narrative meaning through a contrast between two real images, actions or moments. |
+| [film-layered-lighting](skills/film-layered-lighting/SKILL.md) | Plan separate subject and background lighting when a portrait or talking shot lacks depth. |
+| [film-macro-detail](skills/film-macro-detail/SKILL.md) | Capture a useful close detail with accessible equipment and verify practical minimum-focus distance. |
+| [film-recording-preflight](skills/film-recording-preflight/SKILL.md) | Prevent unusable takes by verifying actual recording, audio and storage before filming. |
+| [film-reference-shot-study](skills/film-reference-shot-study/SKILL.md) | Study a reference camera choice and reproduce the transferable technique in original practice footage. |
 
 ## Quality checks
 
-Run `python3 tests/validate_skills.py` to validate the manifest, YAML frontmatter shape, references and file allowlist. All 32 SKILL.md files were additionally checked using the Codex skill creator validator. The checks are structural, not evidence of improved viewer engagement or tool-specific performance. The output of any skill needs human or agent verification against actual footage, environment and platform requirements.
+Run `python3 tests/validate_skills.py` to validate the manifest, YAML frontmatter shape, references, coverage and file allowlist. All 54 skill files were additionally checked with the Codex skill creator validator. These are structural checks, not evidence of improved viewer engagement or perfect tool-specific performance. Each output needs verification against actual footage, environment and platform requirements.
 
 ## Sources and attribution
 
+- [Source-to-skill matrix](SOURCES.md)
+- [Full newsletter coverage ledger](coverage.json)
+- [Partial video catalog](video-coverage.json)
 - [AP Creative Community Newsletter](https://omgadrian.beehiiv.com/archive)
 - [Creator's free resources](https://www.omgadrian.com/newsletterdownloads)
-- [Adrian Per's own site](https://www.omgadrian.com/)
+- [Creator's own site](https://www.omgadrian.com/)
 
-See [SOURCES.md](SOURCES.md) for the source-to-skill matrix. Respect the creator's original work and visit their official resources for original tutorials and courses. This independent collection is not affiliated with or endorsed by Adrian Per.
+Respect the original work and visit the official resources for original tutorials and courses. This independent collection is not affiliated with or endorsed by Adrian Per.
 
 ## License
 

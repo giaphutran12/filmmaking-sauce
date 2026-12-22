@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "skills": [
     "film-purpose-brief",
     "film-story-tension",
@@ -32,6 +32,28 @@
     "film-grade-consistency",
     "film-vertical-depth",
     "film-idea-from-observation",
-    "film-vertical-graphic-layout"
+    "film-vertical-graphic-layout",
+    "film-show-the-tool-in-use",
+    "film-video-postcard",
+    "film-brand-fit",
+    "film-archive-and-present",
+    "film-one-take-monologue",
+    "film-local-documentary",
+    "film-visual-mood",
+    "film-dynamic-static",
+    "film-wordless-story",
+    "film-gear-upgrade-evidence",
+    "film-batch-production",
+    "film-sustainable-practice",
+    "film-log-exposure",
+    "film-visual-metaphor",
+    "film-production-budget",
+    "film-log-grade",
+    "film-one-hour-practice",
+    "film-visual-juxtaposition",
+    "film-layered-lighting",
+    "film-macro-detail",
+    "film-recording-preflight",
+    "film-reference-shot-study"
   ]
 }

@@ -1,0 +1,1156 @@
+{
+  "sitemap": "https://omgadrian.beehiiv.com/sitemap.xml",
+  "checked": "2026-12-22",
+  "coverage_note": "Available written evidence, not linked media or all images; dates are sitemap last-modified dates",
+  "issues": [
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-work-speaks-for-itself",
+      "last_modified": "2026-12-13",
+      "status": "reviewed-spotlight",
+      "note": "Travel immersion, aerial context and a recap that works as a memory; link-only examples not watched.",
+      "skills": [
+        "film-shot-grammar",
+        "film-repeatable-series"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/these-creators-weren-t-playing-it-safe",
+      "last_modified": "2026-11-29",
+      "status": "reviewed-spotlight",
+      "note": "Script, performances, music and color support an emotional farewell; consistent vintage look.",
+      "skills": [
+        "film-purpose-brief",
+        "film-story-tension"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/i-d-rather-be-known-than-seen",
+      "last_modified": "2026-11-22",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-repeatable-series.",
+      "skills": [
+        "film-repeatable-series"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/don-t-scroll-past-this-one",
+      "last_modified": "2026-11-08",
+      "status": "reviewed-spotlight",
+      "note": "A lens review pairs practical opinion with appealing cinematography.",
+      "skills": [
+        "film-show-the-tool-in-use"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/i-m-tired-of-unoriginality",
+      "last_modified": "2026-11-01",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-original-voice, film-footage-ingest.",
+      "skills": [
+        "film-original-voice",
+        "film-footage-ingest"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/someone-in-this-email-just-got-put-on",
+      "last_modified": "2026-10-27",
+      "status": "reviewed-spotlight",
+      "note": "Nostalgic advertising, complementary collaborator strengths, and short place-and-feeling postcards.",
+      "skills": [
+        "film-original-voice",
+        "film-video-postcard"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/how-i-pick-which-brand-deals-to-take",
+      "last_modified": "2026-10-11",
+      "status": "reviewed-distilled",
+      "note": "Brand fit, usage scope, account ad rights and exclusivity matter separately from fee.",
+      "skills": [
+        "film-brand-fit"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/your-next-favorite-creator-might-be-in-here",
+      "last_modified": "2026-10-04",
+      "status": "reviewed-spotlight",
+      "note": "Story-led advertising, complementary perspectives, candid everyday captures and crowd coverage.",
+      "skills": [
+        "film-brand-fit",
+        "film-original-voice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/your-camera-isn-t-the-problem",
+      "last_modified": "2026-09-27",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-lens-intent.",
+      "skills": [
+        "film-lens-intent"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/we-see-you",
+      "last_modified": "2026-09-20",
+      "status": "reviewed-spotlight",
+      "note": "Document the process, not only final results; casual vlogs are a valid form.",
+      "skills": [
+        "film-show-the-tool-in-use"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/what-directing-for-nike-taught-me-about-making-reels",
+      "last_modified": "2026-09-13",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-purpose-brief, film-location-scout.",
+      "skills": [
+        "film-purpose-brief",
+        "film-location-scout"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-work-spoke-for-itself",
+      "last_modified": "2026-09-06",
+      "status": "reviewed-spotlight",
+      "note": "Opening composition, a person in an aerial establishing shot, and deliberate architectural focal point.",
+      "skills": [
+        "film-hook-payoff",
+        "film-shot-grammar"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/quality-or-quantity",
+      "last_modified": "2026-08-30",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-deliberate-repetition.",
+      "skills": [
+        "film-deliberate-repetition"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/shoutout-to-these-creators",
+      "last_modified": "2026-08-23",
+      "status": "reviewed-spotlight",
+      "note": "An emotionally relatable opening sustains a travel montage; adapt a trend personally.",
+      "skills": [
+        "film-hook-payoff",
+        "film-original-voice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/i-turned-down-a-6-figure-brand-deal",
+      "last_modified": "2026-08-16",
+      "status": "reviewed-distilled",
+      "note": "Authentic delivery and full deal scope, not headline fee, govern sponsor fit.",
+      "skills": [
+        "film-brand-fit"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/someone-in-this-community-just-got-put-on",
+      "last_modified": "2026-08-09",
+      "status": "reviewed-spotlight",
+      "note": "Cinematic intro plus varied candid recap footage; vivid environment/color helps express sports movement.",
+      "skills": [
+        "film-video-postcard",
+        "film-shot-grammar"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/stop-letting-views-decide-how-you-feel",
+      "last_modified": "2026-08-02",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-export-readback, film-review-craft-vs-reach.",
+      "skills": [
+        "film-export-readback",
+        "film-review-craft-vs-reach"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-three-rising-creators-i-think-have-a-great-cinematic-eye-1",
+      "last_modified": "2026-08-23",
+      "status": "reviewed-spotlight",
+      "note": "Ordinary milestones are legitimate stories; monochrome reinforces humor; unusual perspective prompts curiosity.",
+      "skills": [
+        "film-story-tension",
+        "film-original-voice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/whats-holding-you-back-as-a-creator",
+      "last_modified": "2026-07-19",
+      "status": "reviewed-duplicate",
+      "note": "Three traps recur: perfectionism, equipment fixation, and chasing trends.",
+      "skills": [
+        "film-deliberate-repetition",
+        "film-original-voice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-three-rising-creators-i-think-have-a-great-cinematic-eye",
+      "last_modified": "2026-07-12",
+      "status": "reviewed-spotlight",
+      "note": "Review a lens during a real shoot; leading lines and calm mood are intentional choices.",
+      "skills": [
+        "film-show-the-tool-in-use",
+        "film-shot-grammar"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/i-want-to-put-your-film-in-times-square",
+      "last_modified": "2026-06-28",
+      "status": "reviewed-announcement",
+      "note": "Past contest; short-duration and rights constraints are useful but contest-specific. No new generalized filmmaking instruction.",
+      "skills": []
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/new-creator-spotlight-just-dropped",
+      "last_modified": "2026-06-21",
+      "status": "reviewed-spotlight",
+      "note": "Short place snapshots can show a moment in 30–60 seconds; experimental animation and stop motion praised.",
+      "skills": [
+        "film-video-postcard",
+        "film-story-before-effects"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/i-film-on-my-phone-more-than-my-camera-now",
+      "last_modified": "2026-06-14",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-phone-exposure.",
+      "skills": [
+        "film-phone-exposure"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/two-creators-two-countries-one-creator-spotlight",
+      "last_modified": "2026-06-07",
+      "status": "reviewed-spotlight",
+      "note": "Combine historical and current trip imagery to express shared experience; seamless cuts and authentic color.",
+      "skills": [
+        "film-archive-and-present",
+        "film-grade-consistency"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-only-osmo-pocket-3-settings-that-matter",
+      "last_modified": "2026-05-31",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-osmo-pocket-3.",
+      "skills": [
+        "film-osmo-pocket-3"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/this-week-s-creator-spotlight-picks-are-in",
+      "last_modified": "2026-05-24",
+      "status": "reviewed-spotlight",
+      "note": "Pan movement, grain and cool color create music-video mood; test shadow/color variation.",
+      "skills": [
+        "film-motion-match",
+        "film-grade-consistency"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-key-to-better-edits",
+      "last_modified": "2026-05-17",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-motion-match, film-swell-contrast.",
+      "skills": [
+        "film-motion-match",
+        "film-swell-contrast"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/did-you-make-the-cut-this-week-on-creator-spotlights",
+      "last_modified": "2026-05-10",
+      "status": "reviewed-spotlight",
+      "note": "Frame a moving subject at a deliberate anchor; music and personal angle make familiar subjects distinctive.",
+      "skills": [
+        "film-vertical-depth",
+        "film-original-voice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/being-cringe-is-a-superpower",
+      "last_modified": "2026-05-03",
+      "status": "reviewed-distilled",
+      "note": "A simple unscripted direct-to-camera format and story-motivated effects before polish.",
+      "skills": [
+        "film-one-take-monologue",
+        "film-story-before-effects"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/creators-i-m-drawn-to-for-their-depth-and-intention",
+      "last_modified": "2026-04-26",
+      "status": "reviewed-spotlight",
+      "note": "Natural pacing, film texture and music tied to the place and emotion.",
+      "skills": [
+        "film-rhythm-first",
+        "film-grade-consistency"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/camera-giveaway-winners",
+      "last_modified": "2026-04-19",
+      "status": "reviewed-distilled",
+      "note": "Local-business stories can use observation, interviews, archival photos and meaningful process visuals.",
+      "skills": [
+        "film-local-documentary",
+        "film-archive-and-present"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/this-is-what-happens-when-you-care-about-details",
+      "last_modified": "2026-04-12",
+      "status": "reviewed-spotlight",
+      "note": "A strong opening frame, lighting for mood and an intentional title can support a short format.",
+      "skills": [
+        "film-hook-payoff",
+        "film-visual-mood"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/everyone-asks-here-s-the-answer",
+      "last_modified": "2026-04-05",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-text-occlusion.",
+      "skills": [
+        "film-text-occlusion"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/this-is-the-kind-of-work-i-keep-thinking-about",
+      "last_modified": "2026-03-29",
+      "status": "reviewed-spotlight",
+      "note": "Clear simple messaging and a cohesive set where each frame stands alone.",
+      "skills": [
+        "film-purpose-brief",
+        "film-shot-grammar"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/a-15-minute-storytelling-masterclass",
+      "last_modified": "2026-03-22",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-story-tension.",
+      "skills": [
+        "film-story-tension"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/three-creators-worth-checking-out",
+      "last_modified": "2026-03-15",
+      "status": "reviewed-spotlight",
+      "note": "Handheld movement changes the emotional intensity; contrast/exposure choices convey place.",
+      "skills": [
+        "film-visual-mood",
+        "film-dynamic-static"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/make-a-short-film-win-a-camera",
+      "last_modified": "2026-03-08",
+      "status": "reviewed-duplicate",
+      "note": "Past contest plus text-masking workflow and supporting words as deliberate emphasis.",
+      "skills": [
+        "film-text-occlusion",
+        "film-local-documentary"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/creator-spotlight-the-standard-is-changing",
+      "last_modified": "2026-03-01",
+      "status": "reviewed-spotlight",
+      "note": "Food prep context strengthens a review; nostalgia and modern composition can coexist.",
+      "skills": [
+        "film-show-the-tool-in-use",
+        "film-detail-broll"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/i-posted-every-day-for-a-year-here-s-what-happened",
+      "last_modified": "2026-02-22",
+      "status": "reviewed-duplicate",
+      "note": "Practice and clear direction make production faster; creator-specific time benchmarks are not guarantees.",
+      "skills": [
+        "film-deliberate-repetition"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/i-m-breaking-down-my-content-writing-process",
+      "last_modified": "2026-02-18",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-idea-from-observation.",
+      "skills": [
+        "film-idea-from-observation"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-top-three-creators-whose-work-stunned-me-this-week-are",
+      "last_modified": "2026-02-15",
+      "status": "reviewed-spotlight",
+      "note": "Real motion or a restrained post-production zoom can add energy; colored light shapes compositions.",
+      "skills": [
+        "film-dynamic-static",
+        "film-visual-mood"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/what-creator-type-are-you",
+      "last_modified": "2026-02-08",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-story-before-effects.",
+      "skills": [
+        "film-story-before-effects"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-work-coming-out-of-apcc-this-week",
+      "last_modified": "2026-02-01",
+      "status": "reviewed-spotlight",
+      "note": "A personal definition of home turns familiar locations and imagery into an emotional story.",
+      "skills": [
+        "film-original-voice",
+        "film-story-tension"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/here-s-a-simple-fix-to-improve-your-content",
+      "last_modified": "2026-01-25",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-shot-grammar.",
+      "skills": [
+        "film-shot-grammar"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/these-creators-just-raised-the-bar",
+      "last_modified": "2026-01-18",
+      "status": "reviewed-spotlight",
+      "note": "A documentary opening and cohesive series frame a high-stakes real decision.",
+      "skills": [
+        "film-repeatable-series",
+        "film-hook-payoff"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/your-2026-guide-for-building-better-content",
+      "last_modified": "2026-01-11",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-grade-consistency.",
+      "skills": [
+        "film-grade-consistency"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-creators-capturing-our-attention-in-2026",
+      "last_modified": "2026-01-04",
+      "status": "reviewed-spotlight",
+      "note": "Reflect honestly on what travel taught you; frame city life intentionally.",
+      "skills": [
+        "film-video-postcard",
+        "film-original-voice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/3-mistakes-ruining-your-vertical-shots-and-how-to-fix-them",
+      "last_modified": "2025-12-28",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-vertical-graphic-layout.",
+      "skills": [
+        "film-vertical-graphic-layout"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/meet-the-creators-crushing-the-week",
+      "last_modified": "2025-12-21",
+      "status": "reviewed-spotlight",
+      "note": "A wordless story can use lighting, color and movement to carry meaning.",
+      "skills": [
+        "film-wordless-story",
+        "film-visual-mood"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/how-to-shoot-cinematic-video-on-your-phone",
+      "last_modified": "2025-12-14",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-sync-external-audio.",
+      "skills": [
+        "film-sync-external-audio"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/these-creators-are-making-real-life-moments-cinematic",
+      "last_modified": "2025-12-07",
+      "status": "reviewed-spotlight",
+      "note": "Monochrome and sound reinforce mood; movement blur conveys physical action.",
+      "skills": [
+        "film-visual-mood",
+        "film-phone-exposure"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/master-vertical-video-framing",
+      "last_modified": "2025-11-30",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-consistent-white-balance, film-vertical-depth.",
+      "skills": [
+        "film-consistent-white-balance",
+        "film-vertical-depth"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/my-favorite-creators-this-week-are",
+      "last_modified": "2025-11-23",
+      "status": "reviewed-spotlight",
+      "note": "Animate a still sequence only if it creates contrast; controlled light and color carry mood.",
+      "skills": [
+        "film-story-before-effects",
+        "film-visual-mood"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/your-complete-guide-to-cinematic-storytelling",
+      "last_modified": "2025-11-16",
+      "status": "reviewed-announcement",
+      "note": "Paid curriculum launch and free replay link; no detailed written system, course not accessed.",
+      "skills": []
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/these-creatives-are-up-next",
+      "last_modified": "2025-11-09",
+      "status": "reviewed-spotlight",
+      "note": "Develop a visual concept before a music-video shoot and use color to express an environment.",
+      "skills": [
+        "film-rhythm-first",
+        "film-purpose-brief"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/how-to-build-consistency-without-killing-creativity",
+      "last_modified": "2025-11-02",
+      "status": "reviewed-duplicate",
+      "note": "Workshop overview and tool recommendation; choose upgrades only when the current camera is a demonstrated limit. Actual workshop not reviewed.",
+      "skills": [
+        "film-gear-upgrade-evidence",
+        "film-batch-production"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/my-pick-for-this-week-s-most-inspiring-creators",
+      "last_modified": "2025-10-26",
+      "status": "reviewed-spotlight",
+      "note": "Animation and selective color get attention when deliberate.",
+      "skills": [
+        "film-story-before-effects",
+        "film-visual-mood"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-art-of-doing-nothing",
+      "last_modified": "2025-10-19",
+      "status": "reviewed-distilled",
+      "note": "Schedule true recovery and non-creative recreation; camera fundamentals transfer between brands.",
+      "skills": [
+        "film-sustainable-practice",
+        "film-gear-upgrade-evidence"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/my-top-creator-picks-of-the-week",
+      "last_modified": "2025-10-12",
+      "status": "reviewed-spotlight",
+      "note": "Meaningful writing and complementary imagery support short-form cinema.",
+      "skills": [
+        "film-paper-edit"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-secret-to-posting-more-without-burning-out",
+      "last_modified": "2025-10-05",
+      "status": "reviewed-distilled",
+      "note": "Dedicated writing, shooting, editing and publishing blocks protect focus.",
+      "skills": [
+        "film-batch-production"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-creators-who-blew-our-minds-this-month",
+      "last_modified": "2025-09-28",
+      "status": "reviewed-spotlight",
+      "note": "Mix a carefully motivated aerial overview with handheld experience; cohesive crop decisions.",
+      "skills": [
+        "film-dynamic-static",
+        "film-video-postcard"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-ultimate-sony-shooters-guide",
+      "last_modified": "2025-09-21",
+      "status": "reviewed-text-media-gap",
+      "note": "Text recommends adequate S-Log3 exposure but exact settings are in a visual guide/video not reviewed.",
+      "skills": [
+        "film-log-exposure"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/creator-spotlight-september-s-standouts",
+      "last_modified": "2025-09-14",
+      "status": "reviewed-spotlight",
+      "note": "Personal-life documentation supports connection; coordinate angles, poses and lighting.",
+      "skills": [
+        "film-original-voice",
+        "film-visual-mood"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-cinematic-hack-for-small-spaces",
+      "last_modified": "2025-09-07",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-small-space-coverage.",
+      "skills": [
+        "film-small-space-coverage"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/last-creator-spotlight-of-august-2025",
+      "last_modified": "2025-08-31",
+      "status": "reviewed-spotlight",
+      "note": "Recurring visual symbols and a thoughtful ending make a theme legible; vary focal lengths purposefully.",
+      "skills": [
+        "film-visual-metaphor",
+        "film-lens-intent"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/how-to-talk-budgets-with-clients",
+      "last_modified": "2025-08-24",
+      "status": "reviewed-distilled",
+      "note": "Cost planning, set time, gear, post, revisions and usage separately when quoting.",
+      "skills": [
+        "film-production-budget"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/creators-who-captured-summer-s-goodbye-perfectly",
+      "last_modified": "2025-08-17",
+      "status": "reviewed-spotlight",
+      "note": "Aerial, fixed and handheld angles serve a travel journey; quiet observation conveys memory.",
+      "skills": [
+        "film-dynamic-static",
+        "film-video-postcard"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/why-your-edits-take-so-long-and-how-to-fix-it",
+      "last_modified": "2025-08-10",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-paper-edit.",
+      "skills": [
+        "film-paper-edit"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/these-creator-spotlights-have-raised-the-bar",
+      "last_modified": "2025-08-03",
+      "status": "reviewed-spotlight",
+      "note": "Motivated score, plausible writing and selective color guide emotional focus.",
+      "skills": [
+        "film-visual-mood",
+        "film-rhythm-first"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/color-grading-should-be-easy",
+      "last_modified": "2025-07-27",
+      "status": "reviewed-distilled",
+      "note": "Transform log footage correctly; correct white balance and exposure, then contrast, saturation and curves.",
+      "skills": [
+        "film-log-grade"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/apcc-drone-giveaway-winner-composition-storytelling-ethos",
+      "last_modified": "2025-07-20",
+      "status": "reviewed-spotlight",
+      "note": "Visuals should independently convey meaning; frame focal subject in environment.",
+      "skills": [
+        "film-wordless-story",
+        "film-shot-grammar"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/how-to-stay-inspired-and-a-brand-new-giveaway",
+      "last_modified": "2025-07-13",
+      "status": "reviewed-duplicate",
+      "note": "Deliberately seek lived experiences and map narration to music before editing; platform and library rights differ.",
+      "skills": [
+        "film-idea-from-observation",
+        "film-rhythm-first"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/july-s-standout-creators-are",
+      "last_modified": "2025-07-06",
+      "status": "reviewed-spotlight",
+      "note": "Thoughtful poetry and typographic support; a moving video postcard can feel like sharing a day.",
+      "skills": [
+        "film-video-postcard",
+        "film-story-before-effects"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/how-to-grow-your-audience",
+      "last_modified": "2025-06-29",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-rough-storyboard.",
+      "skills": [
+        "film-rough-storyboard"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/june-s-standout-creators",
+      "last_modified": "2025-06-22",
+      "status": "reviewed-spotlight",
+      "note": "Short-form attention tactics can support long-form openings; contrast between motion and stillness expresses theme.",
+      "skills": [
+        "film-hook-payoff",
+        "film-dynamic-static"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/framing-guide-101-how-to-properly-frame-vertical-video",
+      "last_modified": "2025-06-15",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-vertical-framing.",
+      "skills": [
+        "film-vertical-framing"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/meet-the-creators-leading-this-summer-s-inspiration",
+      "last_modified": "2025-06-08",
+      "status": "reviewed-spotlight",
+      "note": "Distinct acts and focal length choices support a trailer-like narrative; treat the central subject as the focal point.",
+      "skills": [
+        "film-story-tension",
+        "film-lens-intent"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/here-s-why-you-actually-don-t-need-a-better-camera",
+      "last_modified": "2025-06-01",
+      "status": "reviewed-distilled",
+      "note": "A time-boxed one-location, one-idea exercise bypasses analysis paralysis and creates a reviewable practice rep.",
+      "skills": [
+        "film-one-hour-practice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/keeping-things-fresh-on-outdated-trends",
+      "last_modified": "2025-05-25",
+      "status": "reviewed-spotlight",
+      "note": "Resource-light production can still be deliberate; creative angle, color and motion blur personalize a trend.",
+      "skills": [
+        "film-gear-upgrade-evidence",
+        "film-original-voice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/this-is-how-you-actually-make-your-content-stand-out-camera-bag-winner",
+      "last_modified": "2025-05-18",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-solo-focus.",
+      "skills": [
+        "film-solo-focus"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/creator-spotlight-innovating-the-blueprint",
+      "last_modified": "2025-05-11",
+      "status": "reviewed-spotlight",
+      "note": "Grade on-camera material consistently with B-roll; editorial portraits and lifestyle context should work together.",
+      "skills": [
+        "film-grade-consistency",
+        "film-original-voice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/make-your-500-camera-look-like-a-50k-cinema-camera-seriously",
+      "last_modified": "2025-05-04",
+      "status": "reviewed-text-media-gap",
+      "note": "Product and Osmo tutorial links; text suggests making one deliberate image first at an overwhelming location.",
+      "skills": [
+        "film-location-scout",
+        "film-osmo-pocket-3"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/spring-is-here-and-so-is-the-creator-spotlight",
+      "last_modified": "2025-04-27",
+      "status": "reviewed-spotlight",
+      "note": "A short appreciation of ordinary details is enough; length is not a measure of craft.",
+      "skills": [
+        "film-video-postcard"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/this-trick-is-how-you-actually-grab-people-s-attention",
+      "last_modified": "2025-04-30",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-rhythm-first.",
+      "skills": [
+        "film-rhythm-first"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/first-q2-creator-spotlight-of-2025",
+      "last_modified": "2025-04-06",
+      "status": "reviewed-spotlight",
+      "note": "Vary shot scales; coherent shadows, lighting and grade help each image stand alone and as a series.",
+      "skills": [
+        "film-shot-grammar",
+        "film-grade-consistency"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/stop-holding-yourself-back",
+      "last_modified": "2025-03-30",
+      "status": "reviewed-distilled",
+      "note": "Work backwards from a target date and reserve filming, editing, posting and personal blocks.",
+      "skills": [
+        "film-batch-production",
+        "film-sustainable-practice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/if-life-could-take-you-anywhere-where-would-you-go",
+      "last_modified": "2025-03-23",
+      "status": "reviewed-spotlight",
+      "note": "A quiet shot juxtaposed with a powerful scene changes scale and emotional contrast.",
+      "skills": [
+        "film-visual-juxtaposition",
+        "film-story-tension"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-absolute-best-camera-for-content",
+      "last_modified": "2025-04-22",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-match-voiceover-dialogue.",
+      "skills": [
+        "film-match-voiceover-dialogue"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/how-these-creators-are-standing-out",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-spotlight",
+      "note": "Light subject and background separately, choose calm mood against sports energy; an interview can refresh a postcard.",
+      "skills": [
+        "film-layered-lighting",
+        "film-video-postcard"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/hello-from-la",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-context",
+      "note": "Crisis/community update: pause output when the circumstances warrant it; no new technical instruction.",
+      "skills": [
+        "film-sustainable-practice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-first-creator-spotlight-of-the-new-year",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-spotlight",
+      "note": "Low budget is compatible with deliberate story; lighting links a cohesive image series.",
+      "skills": [
+        "film-visual-mood",
+        "film-gear-upgrade-evidence"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/instant-color-grading-solution",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-announcement",
+      "note": "Commercial color preset launch; no documented grading recipe or paid product accessed.",
+      "skills": []
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-last-creator-spotlight-of-2024",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-spotlight",
+      "note": "Letter to one's younger self creates reflective narrative; abstract framing and mood support wonder.",
+      "skills": [
+        "film-visual-metaphor",
+        "film-original-voice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/level-up-your-content-in-2025",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-hook-payoff.",
+      "skills": [
+        "film-hook-payoff"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/creator-spotlight-the-final-chapter",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-spotlight",
+      "note": "Use a concrete action as metaphor for a broader theme; muted palette expresses a foggy morning and sound design strengthens the story.",
+      "skills": [
+        "film-visual-metaphor",
+        "film-visual-mood"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-gear-you-have-vs-the-gear-you-want",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-duplicate",
+      "note": "Select focal length for intended feeling; existing lenses may suffice. Linked tutorial not reviewed.",
+      "skills": [
+        "film-lens-intent"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/november-s-last-creator-highlight",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-spotlight",
+      "note": "Use cinematic montage to express a life transition; silhouettes and monochrome create mood.",
+      "skills": [
+        "film-visual-mood",
+        "film-story-tension"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/filming-techniques-101",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-v0.1",
+      "note": "Written evidence distilled into film-detail-broll.",
+      "skills": [
+        "film-detail-broll"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/first-october-edition-creator-spotlight-fac147b07cc51301",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-spotlight",
+      "note": "Show preparation and concentration before a sporting trick to convey stakes without dialogue.",
+      "skills": [
+        "film-wordless-story",
+        "film-story-tension"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/how-to-edit-faster",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-duplicate",
+      "note": "Detailed pre-production paper edit reduces search and revisions; linked video and images not reviewed.",
+      "skills": [
+        "film-paper-edit"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/first-october-edition-creator-spotlight-e0f858e39c998459",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-spotlight",
+      "note": "Props and hues create nostalgia; travel visual styles, grade and music can create immersion.",
+      "skills": [
+        "film-visual-mood",
+        "film-video-postcard"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/this-is-your-chance-to-win-1-000-000",
+      "last_modified": "2025-04-15",
+      "status": "blocked-text",
+      "note": "Public sitemap entry; no article text returned. No instruction inferred.",
+      "skills": []
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/first-october-edition-creator-spotlight",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-spotlight",
+      "note": "Choreography, transitions and music can serve vulnerability; connect product details to setting.",
+      "skills": [
+        "film-motion-match",
+        "film-rhythm-first"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-realities-of-becoming-a-content-creator",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-duplicate",
+      "note": "Avoid comparing polished highlights to everyday life; shutter, ND and blur referenced in video only.",
+      "skills": [
+        "film-sustainable-practice",
+        "film-phone-exposure"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/the-last-september-spotlight-of-2024",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-spotlight",
+      "note": "Sports ad resolves a theme at payoff; perspective and lines can turn an empty place into nostalgia.",
+      "skills": [
+        "film-story-tension",
+        "film-visual-metaphor"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/celebrating-my-birthday-with-you",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-text-media-gap",
+      "note": "Affordable close-detail gear mentioned; specific technique is linked video rather than text.",
+      "skills": [
+        "film-macro-detail"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/updated-midseptember-creator-spotlight",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-spotlight",
+      "note": "Alternate static and moving shots at meaningful times; overhead lighting can produce a gritty mood.",
+      "skills": [
+        "film-dynamic-static",
+        "film-visual-mood"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/make-shots-dynamic-interesting",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-text-media-gap",
+      "note": "Unusual static perspectives can be as engaging as dynamic camera movement; unsafe rig examples not reproduced.",
+      "skills": [
+        "film-dynamic-static"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/adrian-per-presents-septembers-first-creator-spotlight",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-spotlight",
+      "note": "Document personal perseverance and experiment with raw angles instead of relying on equipment.",
+      "skills": [
+        "film-story-tension",
+        "film-gear-upgrade-evidence"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/stay-ahead-content-avoid-burnout",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-duplicate",
+      "note": "Time-block work, create a content buffer and leave personal recovery space; workspace layout tutorial linked only.",
+      "skills": [
+        "film-batch-production",
+        "film-sustainable-practice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/submission-get-featured-week-find",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-spotlight",
+      "note": "Select and organize archival footage; use a cohesive grade and concise factual location context. Double exposure mentioned without instructions.",
+      "skills": [
+        "film-archive-and-present"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/backlog-content-best-portfolio",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-distilled",
+      "note": "A consistent archive becomes a usable portfolio; check recording status and audio connections before the take.",
+      "skills": [
+        "film-footage-ingest",
+        "film-recording-preflight"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/youre-first-know",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-spotlight",
+      "note": "A self-made nostalgic travel film and photo sequence can preserve memory.",
+      "skills": [
+        "film-video-postcard",
+        "film-archive-and-present"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/thing-worse-algorithm",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-duplicate",
+      "note": "Define time blocks and stop over-focusing on trends or fear of judgment.",
+      "skills": [
+        "film-batch-production",
+        "film-original-voice"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/important-reason-create-art",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-context",
+      "note": "Collaborative arts exhibition and independent craft judgment; no distinct camera procedure.",
+      "skills": [
+        "film-review-craft-vs-reach"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/winner-microphone-giveaway",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-text-media-gap",
+      "note": "Giveaway and consistent-audio video link; text does not contain audio workflow.",
+      "skills": [
+        "film-match-voiceover-dialogue"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/best-microphones-content-creation-list",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-text-media-gap",
+      "note": "Mic recommendations are linked rather than included in the visible article text. No ranking reproduced.",
+      "skills": [
+        "film-recording-preflight"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/join-us-events-free-rsvp",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-announcement",
+      "note": "Past screening and artist profiles; no distinct production technique.",
+      "skills": []
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/invitation-exclusive-script-download",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-distilled",
+      "note": "Writing first, accessible tripod practice, reference mechanism study and illustrative metaphor. Linked script not redistributed.",
+      "skills": [
+        "film-paper-edit",
+        "film-reference-shot-study",
+        "film-visual-metaphor"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/winners",
+      "last_modified": "2025-04-14",
+      "status": "reviewed-duplicate",
+      "note": "Create vertical depth by positioning foreground at a different distance from subject; overhead tutorial linked only.",
+      "skills": [
+        "film-vertical-depth"
+      ]
+    },
+    {
+      "url": "https://omgadrian.beehiiv.com/p/welcome-creator-community",
+      "last_modified": "2025-04-15",
+      "status": "reviewed-announcement",
+      "note": "Community launch with linked sound design/filming tutorials, but no written tutorial details.",
+      "skills": []
+    }
+  ]
+}
