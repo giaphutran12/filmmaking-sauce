@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "skills": [
     "film-purpose-brief",
     "film-story-tension",
@@ -54,6 +54,14 @@
     "film-layered-lighting",
     "film-macro-detail",
     "film-recording-preflight",
-    "film-reference-shot-study"
+    "film-reference-shot-study",
+    "edward-video-rules",
+    "edward-image-rules",
+    "edward-design-rules"
+  ],
+  "owner_rule_skills": [
+    "edward-video-rules",
+    "edward-image-rules",
+    "edward-design-rules"
   ]
 }

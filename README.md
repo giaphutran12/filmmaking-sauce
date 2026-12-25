@@ -1,19 +1,26 @@
 # Filmmaking Sauce
 
-An unofficial, source-attributed collection of original agent skills inspired by filmmaking techniques shared publicly by Adrian Per (@omgadrian). Use them to produce stronger short films, vlogs, and educational videos without merely copying another creator's look.
+Two separate things live here:
 
-**v0.2 — 54 named skills.** Independently enumerated all 121 distinct newsletter posts in [the public sitemap](https://omgadrian.beehiiv.com/sitemap.xml) on 2026-12-22. Written text was available for 120; one remains unavailable. Every URL has a specific review disposition and summary in the coverage manifest. Spotlights, repeating ideas, announcements, and linked-media-only posts do not automatically become new skills.
+- **54 `film-*` skills:** an unofficial, source-attributed collection of original agent skills inspired by filmmaking techniques shared publicly by Adrian Per (@omgadrian).
+- **3 `edward-*` skills:** Edward Tran's own rules for video, pictures and interfaces. They do not come from Adrian Per, and Adrian Per did not write or endorse them.
+
+Use them to produce stronger short films, vlogs, and educational videos without merely copying another creator's look.
+
+**v0.3: 57 named skills.** The three Edward skills are new in this version. For the Adrian Per material, this project independently enumerated all 121 distinct newsletter posts in [the public sitemap](https://omgadrian.beehiiv.com/sitemap.xml) on 2026-12-22. Written text was available for 120; one remains unavailable. Every URL has a specific review disposition and summary in the coverage manifest. Spotlights, repeating ideas, announcements, and linked-media-only posts do not automatically become new skills.
 
 | Coverage | Result |
 |---|---:|
 | Public newsletter sitemap entries | 121 |
 | Written material reviewed | 120 |
 | Unavailable article text | 1 |
-| Total skills | 54 |
+| Skills from the Adrian Per material | 54 |
+| Edward's own rule skills | 3 |
+| Total skills | 57 |
 | Independent audiovisual reviews | 0 |
 | Public video links cataloged | 12 |
 
-This is a review of accessible written evidence, not of every image, linked tutorial, private workshop, paid course or creator video. The video catalog has metadata-only and target-unavailable statuses. No original media, transcripts, article copies or paid assets are included.
+The Adrian Per part is a review of accessible written evidence, not of every image, linked tutorial, private workshop, paid course or creator video. The video catalog has metadata-only and target-unavailable statuses. No original media, transcripts, article copies or paid assets are included.
 
 ## How to use
 
@@ -21,7 +28,21 @@ Each folder in `skills/` is a self-contained Codex skill. Read an applicable `SK
 
 For example, give your agent `$film-paper-edit` when planning an edit, then `$film-motion-match` for continuity-sensitive shots and `$film-export-readback` for final verification. The general steps never authorize external publication or changing source footage.
 
-## Available skills
+## Edward's own rules
+
+These rules came from corrections on real drafts. Each one says what to do, where it stops and how to check it. The 103 video rules keep their numbers, V01 to V103, and each number appears once across the three skills. Some are personal taste, such as yellow subtitles, so choose your own values if you are not working for Edward.
+
+| Skill | Purpose |
+|---|---|
+| [edward-video-rules](skills/edward-video-rules/SKILL.md) | Voice, captions, cuts, story, formats, renders and review, with a taste scale and a first-shot playbook. |
+| [edward-image-rules](skills/edward-image-rules/SKILL.md) | Stills, generated pictures, cut-outs, carousels and site images. |
+| [edward-design-rules](skills/edward-design-rules/SKILL.md) | Interfaces and web pages: phone and computer, tokens, hit areas, labels and proof of use. |
+
+Start with the [first-shot playbook](skills/edward-video-rules/references/first-shot-playbook.md). Each of these skills has a `references/` folder, so install the whole folder and not only `SKILL.md`. Install all three together, because they point to each other.
+
+To cut a first draft from footage and a real voiceover, see Edward's separate open-source tool [content-machine](https://github.com/giaphutran12/content-machine).
+
+## Skills from the Adrian Per material
 
 | Skill | Purpose |
 |---|---|
@@ -82,9 +103,11 @@ For example, give your agent `$film-paper-edit` when planning an edit, then `$fi
 
 ## Quality checks
 
-Run `python3 tests/validate_skills.py` to validate the manifest, YAML frontmatter shape, references, coverage and file allowlist. All 54 skill files were additionally checked with the Codex skill creator validator. These are structural checks, not evidence of improved viewer engagement or perfect tool-specific performance. Each output needs verification against actual footage, environment and platform requirements.
+Run `python3 tests/validate_skills.py` to validate the manifest, YAML frontmatter shape, references, coverage and file allowlist. It also checks that each rule from V01 to V103 appears exactly once. The 54 `film-*` skill files were additionally checked with the Codex skill creator validator; the three `edward-*` skills were not. These are structural checks, not evidence of improved viewer engagement or perfect tool-specific performance. Each output needs verification against actual footage, environment and platform requirements.
 
 ## Sources and attribution
+
+The links below are for the Adrian Per material. [SOURCES.md](SOURCES.md) also says where Edward's rules come from.
 
 - [Source-to-skill matrix](SOURCES.md)
 - [Full newsletter coverage ledger](coverage.json)

@@ -1,5 +1,19 @@
 # Source coverage
 
+## Edward's own rules
+
+`edward-video-rules`, `edward-image-rules` and `edward-design-rules` are Edward Tran's own rules. They were written from corrections Edward gave on real drafts, then rewritten for this public repository without private details. They are not based on the Adrian Per material below, and Adrian Per did not write or endorse them.
+
+- V01 to V103 come from Edward's private video rulebook. Where a rule changed, the newest version is here. V59 is kept only to say that V88 replaced it.
+- I and D numbers were given here to rules Edward stated while working on websites and web products.
+- Some limits and checks were written by an agent to make a rule testable. They are not quotes.
+- The shape of the taste scale (dials, a ban list, a gate) is adapted from [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill), MIT-licensed. The values and rules are Edward's.
+- Platform numbers were read from platform help pages and third-party measurements on 2026-11-30. They were not checked on a phone.
+
+Everything below this line is about the Adrian Per material.
+
+## Newsletter coverage
+
 The canonical public sitemap returned 121 distinct newsletter URLs on 2026-12-22. The per-item manifest `coverage.json` records the sitemap's **last-modified dates** (not publication dates), written evidence availability and a compact original note or explanation for every row.
 
 ## Status counts
